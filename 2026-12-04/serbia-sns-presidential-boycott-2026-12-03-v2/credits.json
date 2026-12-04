@@ -1,0 +1,70 @@
+{
+  "story_id": "serbia-sns-presidential-boycott-2026-12-03",
+  "revision": "v2",
+  "date": "2026-12-04",
+  "reporting_sources": [
+    "https://www.tanjug.rs/english/politics/303320/sns-head-committee-decides-against-partys-participation-in-presidential-polls/vest",
+    "https://www.021.rs/bbc/bbc/463424/sns-ne-ucestvuje-na-predsednickim-izborima-ostanite-kod-kuce-kaze-vucic",
+    "https://abcnews.com/International/wireStory/serb-leader-vucics-party-boycott-presidential-vote-upping-138647653",
+    "https://www.euronews.com/2026/12/04/vucics-former-ruling-party-to-boycott-presidential-election-clearing-way-for-student-list-",
+    "https://apnews.com/article/serbia-presidential-election-students-nominee-4aa3d0b3e4da6922bfd51ecfa44c33d2"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "scope": "Standing owner approval for VNEWS daily-post photos, separate from third-party licenses."
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "Oliver Bunic / European Commission",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aleksandar_Vu%C4%8Di%C4%87_(2024).jpg",
+      "context": "Aleksandar Vučić at the 19 July 2024 meeting in Belgrade. File photo, not the December 3 SNS board vote.",
+      "sha256": "c349c3cd43d0caad9a38c2a7a5acee6fd0cc286adc118c4ca35410fdcf129df9",
+      "changes": "Cropped and resized, adjusted contrast, and added VNEWS typography, photo date/context and visible credits. The Short uses a blurred background derived from each slide."
+    },
+    {
+      "order": 2,
+      "credit": "Emilija Knezevic",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2026-10-22_Studenti_pobedjuju_Vukov_spomenik.jpg",
+      "context": "The Students Win campaign banner before a Students’ List supporters’ gathering in Belgrade on 22 October 2026. File photo, not the December 3 SNS board vote.",
+      "sha256": "838170344038c77a57766e32d372fde8c4c16e119379274f6cfc72e2f8916082",
+      "changes": "Applied the original EXIF orientation and cropped the landscape photo to preserve the entire banner. Cropped and resized, adjusted contrast, and added VNEWS typography, photo date/context and visible credits. The Short uses a blurred background derived from each slide."
+    },
+    {
+      "order": 3,
+      "credit": "Novosloven",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Studentska_lista,_skup_ispred_rektorata.jpg",
+      "context": "Archive photo of a Students’ List gathering outside the University of Belgrade rectorate, September 14, 2026. This is a movement gathering, not the nomination or Dec. 3 party meeting.",
+      "sha256": "dca1e562a7ea33c869c48c7ffdb43c561d454d9f328a3b8e9942eaa5e74b37cd",
+      "changes": "Cropped and resized, adjusted contrast, and added VNEWS typography, archive date/context and visible credit. The Short uses a blurred background derived from the slide."
+    }
+  ],
+  "files": [
+    {
+      "file": "01.jpg",
+      "sha256": "3b2464d752051f7cf572f2b532a773e282db8a1f3cf1e26cc02239f42959a3e3",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-04/serbia-sns-presidential-boycott-2026-12-03-v2/01.jpg"
+    },
+    {
+      "file": "02.jpg",
+      "sha256": "e915935840660588b1f6883e22f7263ba4d87b7e4a97164cf47c712704523397",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-04/serbia-sns-presidential-boycott-2026-12-03-v2/02.jpg"
+    },
+    {
+      "file": "03.jpg",
+      "sha256": "893101a75d911a003026e33d36b59286ed8784edadfc11c4c26e4adbaf69ef36",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-04/serbia-sns-presidential-boycott-2026-12-03-v2/03.jpg"
+    },
+    {
+      "file": "short.mp4",
+      "sha256": "651516a79c0c70991316c11e704402923b2a327e494ca6360270819ff9d24b53",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-04/serbia-sns-presidential-boycott-2026-12-03-v2/short.mp4"
+    }
+  ]
+}
