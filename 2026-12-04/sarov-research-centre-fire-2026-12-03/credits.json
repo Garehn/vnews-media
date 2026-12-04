@@ -1,0 +1,70 @@
+{
+  "story_id": "sarov-research-centre-fire-2026-12-03",
+  "revision": "v1",
+  "date": "2026-12-04",
+  "reporting_sources": [
+    "https://apnews.com/article/russia-nuclear-deaths-d0cea32447d316c4ee474f552e3dbb7b",
+    "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+    "https://www.abc.net.au/news/2026-12-04/emergency-incident-at-russian-nuclear-research-centre-in-sarov/107464422",
+    "https://tass.com/emergencies/2229447",
+    "https://en.apa.az/cis-countries/rosatom-accident-at-sarov-nuclear-center-has-no-environmental-or-radiation-impact-540239"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "scope": "Standing owner approval for VNEWS daily post photos, separate from third-party photo licenses."
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "Spectre2272",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F._%D0%AF%D0%BD%D0%B2%D0%B0%D1%80%D1%8C_2024_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+      "context": "FILE PHOTO / SAROV, NOT THE INCIDENT. Sarov city administration.",
+      "sha256": "0580322cfc29981c40e8c076a369fd507b0be1970688c9031081e3790f2ba993",
+      "changes": "Cropped and resized, adjusted contrast, and added VNEWS typography, file-photo labels, and credits. The Short uses a blurred background derived from each slide."
+    },
+    {
+      "order": 2,
+      "credit": "Spectre2272",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%B4%D1%80%D0%B0%D0%BC%D1%8B._%D0%A4%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8C_2024_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+      "context": "FILE PHOTO / SAROV, NOT THE INCIDENT. Sarov Drama Theatre.",
+      "sha256": "fcbda3137d73a0c6d392e63e4f30f87ebfbbdfb591e9f0bddfb00aa876427ace",
+      "changes": "Cropped and resized, adjusted contrast, and added VNEWS typography, file-photo labels, and credits. The Short uses a blurred background derived from each slide."
+    },
+    {
+      "order": 3,
+      "credit": "Merkushev Vladimir",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shopping_mall_in_Sarov,_Russia.jpg",
+      "context": "FILE PHOTO / SAROV, NOT THE INCIDENT. Plaza shopping mall in Sarov.",
+      "sha256": "1baee6e1e13e4125608bd4d78fcaa4015b37e08ce0a2d56b1596a0ce33f63c6d",
+      "changes": "Cropped and resized, adjusted contrast, and added VNEWS typography, file-photo labels, and credits. The Short uses a blurred background derived from each slide."
+    }
+  ],
+  "files": [
+    {
+      "file": "01.jpg",
+      "sha256": "c834c8d805c10f20c508772be345b25a6b9357095c45b8e37c4e32d4392071d3",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-04/sarov-research-centre-fire-2026-12-03/01.jpg"
+    },
+    {
+      "file": "02.jpg",
+      "sha256": "0f2057e1979bf850ee86758584be4cfa5d21e81f467f68308132e4cbe1ea4519",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-04/sarov-research-centre-fire-2026-12-03/02.jpg"
+    },
+    {
+      "file": "03.jpg",
+      "sha256": "5ce5be8c8ed19b66dcbdcc035b598c19937bf21f4529ad42278e4c5965c4e9b5",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-04/sarov-research-centre-fire-2026-12-03/03.jpg"
+    },
+    {
+      "file": "short.mp4",
+      "sha256": "6f2f407d922258a475a0ef3df6a58a315fd75e04181a96fa9a38ebfdb28d6269",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-04/sarov-research-centre-fire-2026-12-03/short.mp4"
+    }
+  ]
+}
