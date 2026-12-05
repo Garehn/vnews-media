@@ -1,0 +1,130 @@
+{
+  "story_id": "drc-ebola-who-update-2026-12-04",
+  "revision": "v2",
+  "date": "2026-12-05",
+  "reporting_sources": [
+    "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+    "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-03"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Owner standing editorial-photo approval for VNEWS daily posts; no public license asserted.",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ],
+    "publication_authorization": {
+      "date": "2026-12-05",
+      "scope": "Owner authorized publication of these two reviewed explain-follow-v1 carousels on the five active image destinations. YouTube excluded."
+    }
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "Sebastien Kitsa Musayi / AP",
+      "source": "https://dims.apnews.com/dims4/default/b00dbbf/2147483647/strip/true/crop/5760x3840+0+0/resize/1198x798!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F86%2F87%2F13972b675e5dc0ee2b606ab798d9%2F8171eaee41a64e6583274dade36412cf",
+      "publisher_gallery_sources": [
+        "https://apnews.com/article/f0c6ef83ef6a480f8ac62df02ea4ac30",
+        "https://apnews.com/article/65c53256ebeb80fa1156072517622a4a",
+        "https://apnews.com/article/a797cf92698c792ef9ad0a41538b4230"
+      ],
+      "photo_date": "2026-10-27",
+      "location": "Beni, DR Congo",
+      "context": "Patient cleared at the Beni Ebola treatment centre, same outbreak. Archival context for WHO December 4 update.",
+      "public_license": null,
+      "changes": "Crop and resize, slight contrast treatment, photo-date and creator-credit overlays; Anton cover headline, Inter explanation and event-specific follow prompt.",
+      "source_sha256": "58d1e1105b91e4d913f80629177b5dbe02f1a7588cd9ff7e9ee6e53417ac4d50"
+    },
+    {
+      "order": 2,
+      "credit": "Dieudonne Dirole / AP",
+      "source": "https://dims.apnews.com/dims4/default/e2f3cba/2147483647/strip/true/crop/6000x4000+0+0/resize/1198x798!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F7a%2F6b%2F5ea30e1997c56c1b9b4bf1b0dd0d%2F125c5fd24a9346a98581b4e3593cd639",
+      "publisher_gallery_sources": [
+        "https://apnews.com/article/f0c6ef83ef6a480f8ac62df02ea4ac30",
+        "https://apnews.com/article/65c53256ebeb80fa1156072517622a4a",
+        "https://apnews.com/article/a797cf92698c792ef9ad0a41538b4230"
+      ],
+      "photo_date": "2026-10-23",
+      "location": "Tchai, between Ituri and North Kivu, DR Congo",
+      "context": "Ebola response checkpoint, same outbreak. Archival context for WHO December 4 update.",
+      "public_license": null,
+      "changes": "Crop and resize, slight contrast treatment, photo-date and creator-credit overlays; Anton cover headline, Inter explanation and event-specific follow prompt.",
+      "source_sha256": "dd1238ce928e7d56a1594c1db404856df793644dabbaf463c2f7d9d443f7e6d9"
+    },
+    {
+      "order": 3,
+      "credit": "Sebastien Kitsa Musayi / AP",
+      "source": "https://dims.apnews.com/dims4/default/ddc4ac0/2147483647/strip/true/crop/4140x2760+0+0/resize/1198x798!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F78%2F23%2F250579dc69d0fdaef457f3e37831%2Fe49d654073e74b8591bf5035304407b0",
+      "publisher_gallery_sources": [
+        "https://apnews.com/article/f0c6ef83ef6a480f8ac62df02ea4ac30",
+        "https://apnews.com/article/65c53256ebeb80fa1156072517622a4a",
+        "https://apnews.com/article/a797cf92698c792ef9ad0a41538b4230"
+      ],
+      "photo_date": "2026-09-26",
+      "location": "Beni, DR Congo",
+      "context": "Worker and colleague at Beni Ebola treatment centre, same outbreak. Archival context for WHO December 4 update.",
+      "public_license": null,
+      "changes": "Crop and resize, slight contrast treatment, photo-date and creator-credit overlays; Anton cover headline, Inter explanation and event-specific follow prompt.",
+      "source_sha256": "957d414c3dee0f7a375469ca312a3d971dcfa27a0218a41bfc2c2ca596cb3b7a"
+    }
+  ],
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "53af768248b23c9c027c3b1404da3b318674286c270c41e367a7bc93f89ea490",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/drc-ebola-who-update-2026-12-04-v2/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "43d1bb35999c9af1f00ec4e714fbf43cb5932ce376cc0f194274b3e39f733b47",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/drc-ebola-who-update-2026-12-04-v2/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "4e4cb0ed541bd505b06304eafd6235acd85c54909eaf1fd1193a9153ba11d7b1",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/drc-ebola-who-update-2026-12-04-v2/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "83fa4d961ae2a7407895c8ebd2163b322be78bcf7f48db22f7b13684f8f8c5fc",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/drc-ebola-who-update-2026-12-04-v2/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "cb0b9aef82d883bf8b7ccebbe663aeca68a175b94f9068d372cf8f4f39a5029f",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/drc-ebola-who-update-2026-12-04-v2/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "c3fbc877b089af103f4d649c37a04ab62ed256d8054fba961c5efe02fffec3f5",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/drc-ebola-who-update-2026-12-04-v2/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "19c18130ddf3462efd13a47c07b09594cf5cb62b4ae83ce58a6cd00a29577566",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/drc-ebola-who-update-2026-12-04-v2/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "c0650555f87ac6cb6d8d531c7a8d3a787480b3cad3d568be9e9b0e2d80e0a045",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/drc-ebola-who-update-2026-12-04-v2/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "feba92665b22f876c711a961e6d4e7f6e9ea2e244273053f535e8b1b16c0cb20",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/drc-ebola-who-update-2026-12-04-v2/tiktok-03.jpg"
+    }
+  ]
+}

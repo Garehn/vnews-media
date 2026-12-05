@@ -1,0 +1,124 @@
+{
+  "story_id": "beirut-roadblocks-fourth-day-2026-12-04",
+  "revision": "v2",
+  "date": "2026-12-05",
+  "reporting_sources": [
+    "https://apnews.com/article/2aa66fcd36df9df3ec3367e67a96e045",
+    "https://amp.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Owner standing editorial-photo approval for VNEWS daily posts; no public license asserted.",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ],
+    "publication_authorization": {
+      "date": "2026-12-05",
+      "scope": "Owner authorized publication of these two reviewed explain-follow-v1 carousels on the five active image destinations. YouTube excluded."
+    }
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "Bilal Hussein / AP",
+      "source": "https://dims.apnews.com/dims4/default/a8efe5f/2147483647/strip/true/crop/6772x4515+0+0/resize/1440x960!/format/webp/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb9%2Fec%2F9d8b5dd34cee85541c2655941755%2Ff51a954aff5d4059898ebbdec1bd6a55",
+      "publisher_gallery_sources": [
+        "https://apnews.com/article/2aa66fcd36df9df3ec3367e67a96e045"
+      ],
+      "photo_date": "2026-12-04",
+      "location": "Beirut, Lebanon",
+      "context": "Crowd chanting at the December 4 protests.",
+      "public_license": null,
+      "changes": "Crop and resize, slight contrast treatment, photo-date and creator-credit overlays; Anton cover headline, Inter explanation and event-specific follow prompt.",
+      "source_sha256": "3ef95c78b8496e6d0e45a05b78cef28d46428e45725999f618f008973c482af2"
+    },
+    {
+      "order": 2,
+      "credit": "Bilal Hussein / AP",
+      "source": "https://dims.apnews.com/dims4/default/d8900bd/2147483647/strip/true/crop/8433x5622+0+0/resize/1440x960!/format/webp/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fa8%2F2b%2F2b8096eb07c95ad8300c0a7a8a98%2Fa004bed0411f42e2a24fa659704c4fae",
+      "publisher_gallery_sources": [
+        "https://apnews.com/article/2aa66fcd36df9df3ec3367e67a96e045"
+      ],
+      "photo_date": "2026-12-04",
+      "location": "Dahiyeh, Beirut, Lebanon",
+      "context": "An individual praying in Dahiyeh during the protests; does not identify the person as a detainee or suspect.",
+      "public_license": null,
+      "changes": "Crop and resize, slight contrast treatment, photo-date and creator-credit overlays; Anton cover headline, Inter explanation and event-specific follow prompt.",
+      "source_sha256": "282464516a709f7f03b0ae47bfdc74b87d721e9103ff317dba29fa3c264b32b8"
+    },
+    {
+      "order": 3,
+      "credit": "Bilal Hussein / AP",
+      "source": "https://dims.apnews.com/dims4/default/c151a70/2147483647/strip/true/crop/4404x2936+0+0/resize/1440x960!/format/webp/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Ff4%2Ff8%2F4a31b5cfad3f58f3dc76497ee15f%2F9f334d51eb6245228a8e6558fc7a42b9",
+      "publisher_gallery_sources": [
+        "https://apnews.com/article/2aa66fcd36df9df3ec3367e67a96e045"
+      ],
+      "photo_date": "2026-12-04",
+      "location": "Beirut, Lebanon",
+      "context": "Wide protest scene with riot police and fireworks on December 4; no inference that pictured people were detained.",
+      "public_license": null,
+      "changes": "Crop and resize, slight contrast treatment, photo-date and creator-credit overlays; Anton cover headline, Inter explanation and event-specific follow prompt.",
+      "source_sha256": "fb60aaa420f76d8051bd12e12ffb8ccb19cc4209173c0ed96a7b868820687771"
+    }
+  ],
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "4f26ddc86b48a7368bd5545c3324fe2ccfb0d492332241c5d908190fd64bedbd",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/beirut-roadblocks-fourth-day-2026-12-04-v2/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "e72a7d466365faac76b0fdc254a147ffd54a59fce5a1b77c76c4b1f2967e47ed",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/beirut-roadblocks-fourth-day-2026-12-04-v2/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "f843ec1b7520d3b3b3a4fcaf9c082c0560bf108c204a36da212249dc5488bff0",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/beirut-roadblocks-fourth-day-2026-12-04-v2/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "1c739e49479ddbb04d5d8ad807c5ef3c40e652b73503a14f30e368429bc49c65",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/beirut-roadblocks-fourth-day-2026-12-04-v2/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "72cd4cc404ace999b7b8ccc14e536fdd82e9d88d2c4518da67d04b3d9e948ea8",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/beirut-roadblocks-fourth-day-2026-12-04-v2/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "331f7891b959cfa148a98f9382c4da07bdd69b85d3fa8407a275f193b9591adf",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/beirut-roadblocks-fourth-day-2026-12-04-v2/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "e5cf4efd559be42d983c8674e1d471de211516d905f79dcc90d3859e482fa6ae",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/beirut-roadblocks-fourth-day-2026-12-04-v2/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "3ca2d5c5fc38f43ef1e4b9ff3e958746d2c492be8c54a50183d0c6130282dc1e",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/beirut-roadblocks-fourth-day-2026-12-04-v2/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "732a2e1859871e8924156814bfe5e3f7fe3b88da2e00f7d06795782d9e508ac8",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-05/beirut-roadblocks-fourth-day-2026-12-04-v2/tiktok-03.jpg"
+    }
+  ]
+}
