@@ -1,0 +1,123 @@
+{
+  "story_id": "zaporizhzhia-external-power-restored-2026-12-05",
+  "revision": "v1",
+  "date": "2026-12-06",
+  "reporting_sources": [
+    "https://energoatom.com.ua/news/zaes-vidnovila-zivlennia-vlasnix-potreb-vid-objednanoyi-energosistemi-ukrayini",
+    "https://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Standing owner editorial-photo approval for VNEWS daily posts; CC BY 2.0 also verified for all three source photos.",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ]
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "Fredrik Dahl / IAEA",
+      "source": "https://commons.wikimedia.org/wiki/File:Zaporizhzhya_NPP_(02011688)_(52985183166).jpg",
+      "original_source": "https://www.flickr.com/photos/iaea_imagebank/52985183166/",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Zaporizhzhya_NPP_%2802011688%29_%2852985183166%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "photo_date": "2023-06-15",
+      "location": "Zaporizhzhia",
+      "context": "Distant public exterior panorama of the plant; archive context, not the December 2026 restoration.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha1": "f13e3368bb6451cd1c2a0a109edb0be91156bfaa",
+      "sha256": "b96eb9bc91878b30cabd262fa5d3b46818a976349c9552abb3b5f9273916e075",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, archive/date and creator/license labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 2,
+      "credit": "Dean Calma / IAEA",
+      "source": "https://commons.wikimedia.org/wiki/File:IAEA_Team_sets_for_Zaporizhzhya_NPP_(02011228)_(52318816173).jpg",
+      "original_source": "https://www.flickr.com/photos/iaea_imagebank/52318816173/",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/IAEA_Team_sets_for_Zaporizhzhya_NPP_%2802011228%29_%2852318816173%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "photo_date": "2022-08-29",
+      "location": "Vienna",
+      "context": "IAEA expert mission team before its 2022 visit to Zaporizhzhia; archive context, not the December 2026 repair work.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha1": "54eaf9bb9a48c1d87c762b6fcaa1f5115cc36b2d",
+      "sha256": "c8e9f988ca92e72866afb3c715a1632b4f95486ae13306af69e7ae1bec58262f",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, archive/date and creator/license labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 3,
+      "credit": "Dean Calma / IAEA",
+      "source": "https://commons.wikimedia.org/wiki/File:1637th_BOG_Press_Briefing_(01614384)_(52352272981).jpg",
+      "original_source": "https://www.flickr.com/photos/iaea_imagebank/52352272981/",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/1637th_BOG_Press_Briefing_%2801614384%29_%2852352272981%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "photo_date": "2022-09-12",
+      "location": "Vienna",
+      "context": "Rafael Mariano Grossi at a public IAEA media briefing covering the Zaporizhzhia visit; archive context, not a December 2026 announcement.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha1": "a41afe937d39934434f2d9def178b2cf92ff3db2",
+      "sha256": "372c1dcf77e7c82f0ccb8c2f080301a5a5f14319163b71b62583d0dd09c52aae",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, archive/date and creator/license labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    }
+  ],
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "eaea148b46b59eff9c7437d6e36ac413fc4879cf3e208bb4591882b6d597d79a",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-06/zaporizhzhia-external-power-restored-2026-12-05/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "16d1e8597b7af08ba6e2126c42efc949a78551943817e0c8064761572a9232ed",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-06/zaporizhzhia-external-power-restored-2026-12-05/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "496b3da34a3ee72e2d49b8053611b8265df161b54467c32d9778e6c737cc3868",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-06/zaporizhzhia-external-power-restored-2026-12-05/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "40e8d8af2f3809f34b0a331d3f32e8572fb1205c1149e61bcb251f90268dbed9",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-06/zaporizhzhia-external-power-restored-2026-12-05/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "566d57eddb8a29f3c2bba85781a53ffba95222d0deceaa7541a54e85f27486ba",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-06/zaporizhzhia-external-power-restored-2026-12-05/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "f8730ebd396b7b938d6cb86d3db6aa16a0e15d91d1a48594b7637079f3c2098c",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-06/zaporizhzhia-external-power-restored-2026-12-05/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "ab9a9109d67ef901b3051e09e950cdc61260124bce45c9583cb40680af54fbb3",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-06/zaporizhzhia-external-power-restored-2026-12-05/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "5c1ef8fbf17d0061e7ce8ca862825ec57331945dc54abbef9c75774fd9a7bb55",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-06/zaporizhzhia-external-power-restored-2026-12-05/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "fe97bcc2899d5960023dafc8f084a556d86fe658fba53390edc8d6d20897b010",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-06/zaporizhzhia-external-power-restored-2026-12-05/tiktok-03.jpg"
+    }
+  ]
+}
