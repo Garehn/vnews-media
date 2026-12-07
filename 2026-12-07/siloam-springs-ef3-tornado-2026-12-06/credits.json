@@ -1,0 +1,149 @@
+{
+  "story_id": "siloam-springs-ef3-tornado-2026-12-06",
+  "revision": "v1",
+  "date": "2026-12-07",
+  "reporting_sources": [
+    "https://x.com/NWSTulsa",
+    "https://www.nbcnews.com/weather/tornadoes/tornado-damages-arkansas-city-rcna613088",
+    "https://www.5newsonline.com/article/weather/weather-impact/nws-ef3-tornado-damage-siloam-springs/527-c72cc5b0-6007-48ac-9c50-73c10b2e798d",
+    "https://x.com/NWSTulsa/status/2129789881580912770"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Standing owner editorial-photo approval for VNEWS daily posts (reaffirmed 6 Dec 2026).",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ]
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "Michael Woods / AP",
+      "source": "https://media.zenfs.com/en/cp_news_842/c6a76ce524572128bd44487edc26536c.jpg",
+      "original_source": "The Associated Press (AP Photo/Michael Woods), syndicated AP photo gallery",
+      "publisher_gallery_sources": [
+        "https://ca.news.yahoo.com/devastation-strong-tornado-tore-small-040216717.html",
+        "https://wtop.com/national/2026/12/devastation-from-a-strong-tornado-that-tore-through-a-small-city-in-arkansas-in-photos/",
+        "https://newsroom.ap.org/editorial-photos-videos/detail?itemId=d29629f0edfb4b26b12b1b7b4a005e4d"
+      ],
+      "download_url": "https://media.zenfs.com/en/cp_news_842/c6a76ce524572128bd44487edc26536c.jpg",
+      "creator": "Michael Woods",
+      "photo_date": "2026-12-06",
+      "location": "Siloam Springs, Arkansas, US",
+      "context": "Event photo / Harbor Freight store debris, Siloam Springs / 6 Dec 2026",
+      "original_caption": "Debris from the Harbor Freight store after it was destroyed by a tornado Sunday, Dec. 6, 2026, in Siloam Springs, Ark. (AP Photo/Michael Woods) - The Associated Press",
+      "license": "Editorial use under owner's standing approval; no public licence (Copyright 2026 The Associated Press)",
+      "license_url": null,
+      "public_license": null,
+      "sha256": "fc2829e73738c0b5d99734b5d87787b271dd41f61021bb45993d049a20c099e9",
+      "source_sha256": "fc2829e73738c0b5d99734b5d87787b271dd41f61021bb45993d049a20c099e9",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 2,
+      "credit": "Michael Woods / AP",
+      "source": "https://media.zenfs.com/en/cp_news_842/72109464407e804981031bd46f85ac48.jpg",
+      "original_source": "The Associated Press (AP Photo/Michael Woods), syndicated AP photo gallery",
+      "publisher_gallery_sources": [
+        "https://ca.news.yahoo.com/devastation-strong-tornado-tore-small-040216717.html",
+        "https://wtop.com/national/2026/12/devastation-from-a-strong-tornado-that-tore-through-a-small-city-in-arkansas-in-photos/",
+        "https://newsroom.ap.org/editorial-photos-videos/detail?itemId=d29629f0edfb4b26b12b1b7b4a005e4d"
+      ],
+      "download_url": "https://media.zenfs.com/en/cp_news_842/72109464407e804981031bd46f85ac48.jpg",
+      "creator": "Michael Woods",
+      "photo_date": "2026-12-06",
+      "location": "Siloam Springs, Arkansas, US",
+      "context": "Event photo / Mobile home park, Siloam Springs / 6 Dec 2026",
+      "original_caption": "Local residents check the damage in a mobile home park after a tornado caused significant damage Sunday, Dec. 6, 2026, in Siloam Springs, Ark. (AP Photo/Michael Woods) - The Associated Press",
+      "license": "Editorial use under owner's standing approval; no public licence (Copyright 2026 The Associated Press)",
+      "license_url": null,
+      "public_license": null,
+      "sha256": "1f267c6265fce5f532e31ee589b64690064b9ae6fd1231e78a83ddb2db7ed5b9",
+      "source_sha256": "1f267c6265fce5f532e31ee589b64690064b9ae6fd1231e78a83ddb2db7ed5b9",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 3,
+      "credit": "Michael Woods / AP",
+      "source": "https://media.zenfs.com/en/cp_news_842/570e15eff02da468cf65d8edeff9a71e.jpg",
+      "original_source": "The Associated Press (AP Photo/Michael Woods), syndicated AP photo gallery",
+      "publisher_gallery_sources": [
+        "https://ca.news.yahoo.com/devastation-strong-tornado-tore-small-040216717.html",
+        "https://wtop.com/national/2026/12/devastation-from-a-strong-tornado-that-tore-through-a-small-city-in-arkansas-in-photos/",
+        "https://newsroom.ap.org/editorial-photos-videos/detail?itemId=d29629f0edfb4b26b12b1b7b4a005e4d"
+      ],
+      "download_url": "https://media.zenfs.com/en/cp_news_842/570e15eff02da468cf65d8edeff9a71e.jpg",
+      "creator": "Michael Woods",
+      "photo_date": "2026-12-06",
+      "location": "Siloam Springs, Arkansas, US",
+      "context": "Event photo / Downed power lines, South Holly St / 6 Dec 2026",
+      "original_caption": "Workers try to remove downed power lines blocking South Holly Street after a tornado moved through the area Sunday, Dec. 6, 2026, in Siloam Springs, Ark. (AP Photo/Michael Woods) - The Associated Press",
+      "license": "Editorial use under owner's standing approval; no public licence (Copyright 2026 The Associated Press)",
+      "license_url": null,
+      "public_license": null,
+      "sha256": "352a0c20bacd050b014009c4e9fd44ffd291736f3474747d4648dc505ad38d4d",
+      "source_sha256": "352a0c20bacd050b014009c4e9fd44ffd291736f3474747d4648dc505ad38d4d",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    }
+  ],
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "b11fd468cc4fac33817bb6e3d809e9791c961f56536802dd732c689b3d56bdd8",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/siloam-springs-ef3-tornado-2026-12-06/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "5d3b6fe9e4e7b21d5154961341eb5b338a38aa79f8b73fd6e9a76ce3f0fd1dd2",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/siloam-springs-ef3-tornado-2026-12-06/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "16a0e0ddf8dc4f56c28287e99c62d75b8eb6b84a9503f37e81f95bd9b677c136",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/siloam-springs-ef3-tornado-2026-12-06/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "bfadedf442ca7115018c85e7c70ebd14ffae66fa67d7ca67334521949061f8f0",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/siloam-springs-ef3-tornado-2026-12-06/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "473800bb421dca471717f1e398049bbce312b433cb64ef2bfdd76c6036f532f9",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/siloam-springs-ef3-tornado-2026-12-06/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "41794479c558c99d8cf72e456bb54b268c78e63d1e1c29707257e04a146ccd3b",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/siloam-springs-ef3-tornado-2026-12-06/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "a6b08c98eb81ab514ef2ecdb76bd3519d71ad291a261329210f604c7960c22aa",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/siloam-springs-ef3-tornado-2026-12-06/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "b07441149a83c19bb124ebb488283d17faf48de0794a99b292a311df57d25bb7",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/siloam-springs-ef3-tornado-2026-12-06/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "f7d94c41b697bbaa539fa714eb1f10a2e93953204f30e055d542a7d04da17ba4",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/siloam-springs-ef3-tornado-2026-12-06/tiktok-03.jpg"
+    }
+  ]
+}
