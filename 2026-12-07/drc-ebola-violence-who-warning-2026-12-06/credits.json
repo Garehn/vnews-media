@@ -1,0 +1,130 @@
+{
+  "story_id": "drc-ebola-violence-who-warning-2026-12-06",
+  "revision": "v1",
+  "date": "2026-12-07",
+  "reporting_sources": [
+    "https://x.com/DrTedros/status/2129501070065828112",
+    "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola",
+    "https://www.bbc.com/news/articles/c69vw0vj8v13o"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Standing owner editorial-photo approval for VNEWS daily posts (reaffirmed 6 Dec 2026).",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ]
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "UNOCHA / Priscilla Lecomte / CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Health_workers_prepare_to_bury_an_infant_during_the_Ebola_breakout_in_Bembi_in_DR_Congo_%C2%A9_UNOCHA_Priscilla_Lecomte_(No_cropped).jpg",
+      "original_source": "[1]",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Health_workers_prepare_to_bury_an_infant_during_the_Ebola_breakout_in_Bembi_in_DR_Congo_%C2%A9_UNOCHA_Priscilla_Lecomte_%28No_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Priscilla Lecomte for the United Nations Office for the Coordination of Humanitarian Affairs (UNOCHA)",
+      "photo_date": "2026-09-10",
+      "location": "Bembei near Bunia, Ituri, DR Congo",
+      "context": "Archive / Red Cross Ebola burial team near Bunia, Ituri / Aug 2026",
+      "original_caption": "Bunia, Ituri, DRC, August 2026. DRC Red Cross volunteers dispatch after receiving an alert about a suspected Ebola case in the community. In Bembei, 17km from Bunia city, the team conducting safe and dignified burials undertakes the burial of Mugayo Shangwe Blessing, a 3-month baby boy. Photo: UNOCHA/Priscilla Lecomte",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sha1": "fb8fc53aeb95fd35c8e6afe826c4db4442de6624",
+      "sha256": "f32306c96182ddaadef8bc495b17080fc10e887f14abd4bf0f34d8ee8f623856",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 2,
+      "credit": "UNCTAD / CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tedros_Adhanom_Ghebreyesus_and_Rebeca_Grynspan_at_High-Level_Event_on_%22Multilateralism_2.0%22_in_Geneva_-_55053448984.jpg",
+      "original_source": "https://www.flickr.com/photos/unctad/55053448984/",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Tedros_Adhanom_Ghebreyesus_and_Rebeca_Grynspan_at_High-Level_Event_on_%22Multilateralism_2.0%22_in_Geneva_-_55053448984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "UN Trade and Development (UNCTAD)",
+      "photo_date": "2026-01-20",
+      "location": "House of Switzerland event, WEF Davos 2026 (per stage signage; Commons title says Geneva)",
+      "context": "File photo / WHO chief Tedros Adhanom Ghebreyesus / Jan 2026",
+      "original_caption": "UN Trade and Development Secretary-General Rebeca Grynspan participates in a high-level event organized by the Permanent Mission of Switzerland to the United Nations in Geneva, focused on rethinking global cooperation in an era of heightened geopolitical tensions, financial constraints and competing narratives. Building on Geneva’s unique multilateral ecosystem and the momentum of the UN80 reform, the discussion explores how multilateralism can adapt to remain effective, agile and impactful.\nThe event examines risks and opportunities for global cooperation, highlighting the role of innovation,",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha1": "c62b972c16b6d411024934937c821c8448f5cc89",
+      "sha256": "20e4bdf867a6748c285c9f1911e53ec2de26a34b120fd35d30d7d899dc301dbe",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 3,
+      "credit": "MONUSCO / CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:MONUSCO_troops_in_Logo_Ituri_DRC.jpg",
+      "original_source": "https://www.flickr.com/photos/monusco/52050077294/",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/MONUSCO_troops_in_Logo_Ituri_DRC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "MONUSCO Photos",
+      "photo_date": "2022-05-04",
+      "location": "Logo, Djugu territory, Ituri, DR Congo",
+      "context": "Archive / UN peacekeepers on patrol in Djugu, Ituri / May 2022",
+      "original_caption": "Logo, Ituri, DRC: After receiving alerts  on  movements of militiamem around the village of Logo in Djugu territory, MONUSCO quickly dispatched a combat patrol to the area. Together with FARDC soldiers, the Bangladeshi peacekeepers succeeded in dislodging these militiamen from the area, thus preventing further atrocities against civilians. The patrol also provided first aid to the injured before evacuating them to Drodro hospital. Photo MONUSCO/Force",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sha1": "e4aa39b34e3acb887c120092b31fc55b84c9cdda",
+      "sha256": "be109d86947fa437fb285bfb55a2e1ab1dd0f1e02d5cde6447648286efe8e8e9",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    }
+  ],
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "1b4870421ffcd93ccc778a5f1a7eda4f4f60b16f66713eb63054237afaadd2f3",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/drc-ebola-violence-who-warning-2026-12-06/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "43ab4d3fe609e0b3820f7c5b1f446cfba2a22790ff972481f5eaa2fb418f3515",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/drc-ebola-violence-who-warning-2026-12-06/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "c088e3ba2bc42ad27ba0e776d993a3b8168d9458930b791b25c1207e772dbc60",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/drc-ebola-violence-who-warning-2026-12-06/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "7e60c3e2983050cd72abd414a3948ae95f4ca1b0a8fa4a1ee4015f8fca0a6610",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/drc-ebola-violence-who-warning-2026-12-06/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "5c87a1db1b13bb97aab511a7d2d781d352796121894899ed2092327f91669635",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/drc-ebola-violence-who-warning-2026-12-06/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "2c2cb2b56a0a7d58cd7367de8f0ad8da2dfbf2830c800403356f1869d669eab4",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/drc-ebola-violence-who-warning-2026-12-06/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "1c08419ccb79e49f4d9cf85c0fc3bb361c3c69e38ecabe6d07769422b579b15a",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/drc-ebola-violence-who-warning-2026-12-06/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "12b130a144998dafdb59fe50f7527c6ccf8b15b499066ec566b8185dacc14467",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/drc-ebola-violence-who-warning-2026-12-06/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "d990b73613594bd6c88ffa9de2f5120d7ee6894d22eb7f14603f2e33a6de9c8d",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-07/drc-ebola-violence-who-warning-2026-12-06/tiktok-03.jpg"
+    }
+  ]
+}
