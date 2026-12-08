@@ -1,0 +1,131 @@
+{
+  "story_id": "exchange-owa-zero-day-cisa-kev-2026-12-07",
+  "revision": "v1",
+  "date": "2026-12-08",
+  "reporting_sources": [
+    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+    "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Standing owner editorial-photo approval for VNEWS daily posts (reaffirmed 6 Dec 2026).",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ]
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "Debs / CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Microsoft_sign_at_night_at_The_Bravern_Building_1.jpg",
+      "original_source": "https://www.flickr.com/photos/littledebbie11/3109488109/",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Microsoft_sign_at_night_at_The_Bravern_Building_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Debs (ò‿ó)♪",
+      "photo_date": "2008-12-14",
+      "location": "The Bravern, Bellevue, Washington, USA",
+      "context": "File photo / Microsoft offices, Bellevue, Washington / Dec 2008",
+      "original_caption": "Microsoft sign at night at The Bravern Building 1",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "sha1": "0227149ab9b172463201bb030efe3863a4cecf08",
+      "sha256": "8671fc2236077e9de92be44a3d69cc4a87826c0e7d2c35c64b125c236c17ad3e",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 2,
+      "credit": "BalticServers.com / CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+      "original_source": "{{self-photographed}}",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/BalticServers_data_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "BalticServers.com",
+      "photo_date": "2013-03-17",
+      "location": "BalticServers server room (Lithuania)",
+      "context": "File photo / server room, not Microsoft / 2013",
+      "original_caption": "Server room of BalticServers",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sha1": "9fb6a4081d428ea532128abd9f1da08344224e0c",
+      "sha256": "7bb78d0c45d6f2dd98adf4c79eb084612a9fc5f251d5040eff8a7720eeb4d0bd",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 3,
+      "credit": "Raysonho / CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:MicrosoftCanada.jpg",
+      "original_source": "{{own}}",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/MicrosoftCanada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Raysonho @ Open Grid Scheduler / Grid Engine",
+      "photo_date": "2011-03-25",
+      "location": "Microsoft Canada building",
+      "context": "File photo / Microsoft Canada building / Mar 2011",
+      "original_caption": "Microsoft Canada Building",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "sha1": "abda4f40321ecfef347a830ecb15dad3f1b5099b",
+      "sha256": "f107c1413488ba5b0de55278e5f794bad6b18ff234d312591dd2c2f488d0bd74",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    }
+  ],
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "86da10a4826b4761a0712407905c38073f28bec3548eb56758d2576b1ed195de",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/exchange-owa-zero-day-cisa-kev-2026-12-07/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "de43e678b7f194fa642df7089dbc11312c19c44433311cf71dc3cc2321cbdc50",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/exchange-owa-zero-day-cisa-kev-2026-12-07/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "300dcda4efcdbba2ac1f016757a738b157250f2019568fe7095f4a22e11cbfd0",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/exchange-owa-zero-day-cisa-kev-2026-12-07/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "8694ad00994d7e85d3fb035f65e39152a0babaafd11170c7a6a6435067facc54",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/exchange-owa-zero-day-cisa-kev-2026-12-07/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "63c8eee516b37c091630322bda3f9abb084514fc09934c7b9d5015664afb556b",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/exchange-owa-zero-day-cisa-kev-2026-12-07/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "b05ef620ca5cdfaf0da72b1d3a56bcdd7afa998a4ae74335f605a45a14418b1b",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/exchange-owa-zero-day-cisa-kev-2026-12-07/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "73c15265f48c71cb2ed1914a579ec2cf21b115bd824d270a94fc0a83be55d235",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/exchange-owa-zero-day-cisa-kev-2026-12-07/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "e8382ee684f32c8ed5de2c8f2947e24c82e65acb5b8f1819c0a01af4d3dce70e",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/exchange-owa-zero-day-cisa-kev-2026-12-07/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "ec894a63ad92ea6c44046bd2c870084900ed101a6394b1ca9494485a2f958300",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/exchange-owa-zero-day-cisa-kev-2026-12-07/tiktok-03.jpg"
+    }
+  ]
+}
