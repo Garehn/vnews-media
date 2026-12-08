@@ -1,0 +1,130 @@
+{
+  "story_id": "houthi-missile-riyadh-intercepted-2026-12-07",
+  "revision": "v1",
+  "date": "2026-12-08",
+  "reporting_sources": [
+    "https://www.spa.gov.sa/w1661220",
+    "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh-region/4151182",
+    "https://english.alarabiya.net/News/saudi-arabia/2026/12/08/saudiled-coalition-intercepts-houthi-missile-fired-toward-riyadh-region-"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Standing owner editorial-photo approval for VNEWS daily posts (reaffirmed 6 Dec 2026).",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ]
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "B.alotaby / CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_(KAFD)_and_the_famous_Kingdom_Tower_.jpg",
+      "original_source": "{{own}}",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_%28KAFD%29_and_the_famous_Kingdom_Tower_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "B.alotaby",
+      "photo_date": "2016-04-03",
+      "location": "Riyadh, Saudi Arabia",
+      "context": "Archive / Riyadh skyline / Apr 2016",
+      "original_caption": "Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha1": "40da28e8354d46b4d1b57265efc201abbb9d7aeb",
+      "sha256": "f7a8c0570afb5d9df3d376ed4b1656261ff6f51b3978e8a4f7017b39bc8c1d0e",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 2,
+      "credit": "Hssengineering / CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:TWS_295_Sirens,_Saudi_Arabia_Warning_System.jpg",
+      "original_source": "{{own}}",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/TWS_295_Sirens%2C_Saudi_Arabia_Warning_System.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Hssengineering",
+      "photo_date": "2013-04-07",
+      "location": "Saudi Arabia",
+      "context": "File photo / warning sirens, Saudi Arabia / 2013",
+      "original_caption": "Saudi Arabian Warning sirens system",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha1": "337cfdfa55f66ecd969a2abf25aef26314d8937e",
+      "sha256": "3530edfa4aafb75f8bc0a569dded12269228a87d475e2eca42d605fffe7e9f7b",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 3,
+      "credit": "B.alotaby / CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+      "original_source": "{{own}}",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Riyadh_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "B.alotaby",
+      "photo_date": "2018-02-08",
+      "location": "Riyadh, Saudi Arabia",
+      "context": "Archive / Riyadh skyline / Feb 2018",
+      "original_caption": "Riyadh Skyline  is growing. Dated February 2018",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha1": "2a8250488a1dde6d33810906e80495dacef941bf",
+      "sha256": "38abde281f23159d3cd0da27974a0f21843433927e9204107b00637c8235bbaa",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    }
+  ],
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "eab0e4c518ea04eee423527385cbf5a3ce03881da3ab4763e3978148227515aa",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/houthi-missile-riyadh-intercepted-2026-12-07/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "07f2e606d9c1cb6c637a0ea0160dec56b5443d96cc23d9a99e2b517935473764",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/houthi-missile-riyadh-intercepted-2026-12-07/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "93b8ed8d1e3552ca8ec5779672cc47a5af4ee60cafac81c5c00a6755e86c73e0",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/houthi-missile-riyadh-intercepted-2026-12-07/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "fff2006b8094a329b9b0b6cd530b2ad1b58f7fa3a4d5040aafddaed9569e8aef",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/houthi-missile-riyadh-intercepted-2026-12-07/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "4088371278ce40465de20073d91941049f98922a588eb683c7a9a3093474b299",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/houthi-missile-riyadh-intercepted-2026-12-07/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "f8e0c3528b54cc2eee3a8c7aa94f0b01ce0f288955269cfcaf08a2709ca2aff7",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/houthi-missile-riyadh-intercepted-2026-12-07/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "56c305a657d64170d7bedf8dce5c87376e501b027042afbf290e714c8b8bf613",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/houthi-missile-riyadh-intercepted-2026-12-07/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "da8a1ebc2361155fdb20e24c06b3adb233b1fc3dcbb3df20f5ad8bb433c59b26",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/houthi-missile-riyadh-intercepted-2026-12-07/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "07f4a34f56d323054bb22f94dd46eb4571ebe6c17bb130bd6211ddae023c87b4",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/houthi-missile-riyadh-intercepted-2026-12-07/tiktok-03.jpg"
+    }
+  ]
+}
