@@ -1,0 +1,130 @@
+{
+  "story_id": "didcot-barracks-suspicious-items-2026-12-07",
+  "revision": "v1",
+  "date": "2026-12-08",
+  "reporting_sources": [
+    "https://www.thamesvalley.police.uk/news/thames-valley/news/2026/december/w.c-7-dec/update-on-incident-at-vauxhall-barracks/",
+    "https://www.bbc.co.uk/news/articles/ckz6q7ynyv2qo",
+    "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Standing owner editorial-photo approval for VNEWS daily posts (reaffirmed 6 Dec 2026).",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ]
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "Graham Mitchell / CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_Logistic_Corps_Mercedes_Benz_Atego_bomb_disposal_truck.jpg",
+      "original_source": "https://www.flickr.com/photos/grahammitchellphotography/54650748425/",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Royal_Logistic_Corps_Mercedes_Benz_Atego_bomb_disposal_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Graham  Mitchell",
+      "photo_date": "2025-07-07",
+      "location": "UK",
+      "context": "File photo / Army bomb disposal truck / Jul 2025",
+      "original_caption": "UF 34 AB, Mercedes-Benz Atego Bomb Disposal, IMG_4797.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "sha1": "8258521b7839994a09816fd89bd3341c55a5716c",
+      "sha256": "cfcf4ba14caf05692de5780a4600cddea4f014da90403058320a97f01e73f026",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 2,
+      "credit": "Oscar Taylor / CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vauxhall_Barracks_-_geograph.org.uk_-_7721776.jpg",
+      "original_source": "https://commons.wikimedia.org/wiki/File:Vauxhall_Barracks_-_geograph.org.uk_-_7721776.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Vauxhall_Barracks_-_geograph.org.uk_-_7721776.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Oscar Taylor",
+      "photo_date": "2024-03-03",
+      "location": "Vauxhall Barracks, Didcot, Oxfordshire, UK",
+      "context": "Archive / Vauxhall Barracks, Didcot / Mar 2024",
+      "original_caption": "Vauxhall Barracks",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sha1": "da69da29ce88b084b5ec4fa9bbf50d95187741a3",
+      "sha256": "74ab9ed303493677bda59d1b6a01d3fd90a6c4997d400a77b3f2269d5315240a",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 3,
+      "credit": "MOD / Graeme Main / OGL v1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:11_EOD_Regiment_RLC_MOD_45164632.jpg",
+      "original_source": "https://commons.wikimedia.org/wiki/File:11_EOD_Regiment_RLC_MOD_45164632.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/11_EOD_Regiment_RLC_MOD_45164632.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Graeme Main",
+      "photo_date": "2016-04-05",
+      "location": "Exercise Shamal Storm 16, Jordan (per MOD series)",
+      "context": "File photo / 11 EOD Regiment RLC vehicles / Apr 2016",
+      "original_caption": "Pictured are two heavily armoured 6 wheeled Mastiff Protected Patrol Vehicles from 11 (EOD) Regiment, Royal Logistic Corps.\nThe regiment employs around 500 specialist soldiers selected from five individual corps within the British Army. \nMastiff is a heavily armoured, 6 x six-wheel-drive patrol vehicle which carries eight troops, plus two crew.\nThey have Bowman radios and electronic countermeasures and are fitted with additional armour beyond the standard level to ensure they have the best possible protection.\n\nOrganization: MOD\nObject Name: t063d096\nSupplemental Categories: Engineering Vehicl",
+      "license": "OGL v1.0",
+      "license_url": "http://NationalArchives.gov.uk/doc/open-government-licence/version/1/",
+      "sha1": "b2bc943f6385ce5ae2d108b0347951f43bce7933",
+      "sha256": "27c0fa88627b0a2b85352a2489294374f136a6f4a1778c8c198869f8621f9672",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    }
+  ],
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "7a0fca2cf8d747dd1680ea27a557094a233a77661197c3cdd72ae88fc51d646f",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/didcot-barracks-suspicious-items-2026-12-07/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "a62107811afa404425926554eb00f3b16d774b4c48ef3a60bba6b5ee64aa9c9b",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/didcot-barracks-suspicious-items-2026-12-07/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "2357085832899d3d7ec2e9ceb55fdd5cb57b29640901454137e3a6cf5797218b",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/didcot-barracks-suspicious-items-2026-12-07/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "71017ccd30a8a76eae500cf8a2421f5a1b00d0df296e97490e8dca8ce97801ee",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/didcot-barracks-suspicious-items-2026-12-07/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "fbbbd40c8ede78fa4be17d3f6b8200330e129d8adef344098f24aca168961569",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/didcot-barracks-suspicious-items-2026-12-07/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "0d349d8c153bcec107f46cc886d1eb2f1b3434968c6ec08af8e107052d9d7031",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/didcot-barracks-suspicious-items-2026-12-07/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "dbe48c520a4fd65f39a71723d7c86e431589446b22fb8bf28219b5ef3630991c",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/didcot-barracks-suspicious-items-2026-12-07/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "41268fbccab9544ff797548bd8527d72523738bf2b2efb1a84d25b4be7a65286",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/didcot-barracks-suspicious-items-2026-12-07/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "04126d294c0a38c52c2a8a370525e19767a775c964f40290d6750f0c8e34b5fa",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-08/didcot-barracks-suspicious-items-2026-12-07/tiktok-03.jpg"
+    }
+  ]
+}
