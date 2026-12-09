@@ -1,0 +1,132 @@
+{
+  "story_id": "houthi-kingdom-tower-riyadh-strike-2026-12-09",
+  "revision": "v1",
+  "date": "2026-12-09",
+  "reporting_sources": [
+    "https://www.spa.gov.sa/en/N2746877",
+    "https://saudigazette.com.sa/article/666825/saudi-arabia/houthi-projectile-hits-riyadh-tower-injuring-13-and-causing-damage",
+    "https://www.arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733",
+    "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+    "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Standing owner editorial-photo approval for VNEWS daily posts (reaffirmed 6 Dec 2026).",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ]
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "Francisco Anzola / CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre,_Feb2009.jpg",
+      "original_source": "https://www.flickr.com/photos/fran001/12753943814",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kingdom_Centre%2C_Feb2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Francisco Anzola",
+      "photo_date": "2009-02",
+      "location": "Riyadh, Saudi Arabia",
+      "context": "Archive / Kingdom Centre, Riyadh / Feb 2009",
+      "original_caption": "Kingdom Centre, Feb2009",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "sha1": "c387e8efc523a0a8be945a107155e88dc941e33f",
+      "sha256": "a15008e43a30157b8316980e50e26fb66ceaed24c46bcdb644accf55e80d0002",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 2,
+      "credit": "Hamza A. Durrani / CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre_Riyadh_2024.jpeg",
+      "original_source": "{{own}}",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kingdom_Centre_Riyadh_2024.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Hamza A. Durrani",
+      "photo_date": "2024-10-28",
+      "location": "Riyadh, Saudi Arabia",
+      "context": "Archive / Kingdom Centre, Riyadh, at night / Oct 2024",
+      "original_caption": "Kingdom Centre in Riyadh, October 2024",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha1": "1951500fc9077bfd59ec869945f66aea54da4e98",
+      "sha256": "77463c2f590d6d78b5d87b1f0be796066764d72823d2eb1c53b979dc141e2e18",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 3,
+      "credit": "AA jhr / CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kingdom_tower_(AA_jhr)_-_Flickr.jpg",
+      "original_source": "[https://www.flickr.com/photos/besho/2090724237 Kingdom tower]",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Kingdom_tower_%28AA_jhr%29_-_Flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "AA jhr",
+      "photo_date": "2007-12-05",
+      "location": "Riyadh, Saudi Arabia",
+      "context": "Archive / Kingdom Tower, Riyadh / Dec 2007",
+      "original_caption": "Flickr tags: AALjhr, arabia, Blue, Building, center, HDR, Kingdom, KSA, LUMIX, Panasonic, Reflect, Riyadh, Saudi, Sky",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "sha1": "561ed57467569c881b511b33797b844701202681",
+      "sha256": "b8efb176aa68ecf624d1f4c9966465abdf27947e17028af1b77e9441aa41b6d8",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    }
+  ],
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "993100c63eae6164934e8a4683055e9ff2d4ba4f2d6eda6c7add94efb8270cae",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-09/houthi-kingdom-tower-riyadh-strike-2026-12-09/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "1d569efa95b974bc502b384052fb3b71e41598f8e0c5e1e97c90b4a575cb478e",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-09/houthi-kingdom-tower-riyadh-strike-2026-12-09/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "561c48ae4de82354194656966dac0da1dd09d5c17518834d056e79a92e1863ec",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-09/houthi-kingdom-tower-riyadh-strike-2026-12-09/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "e6ed446e7565c61fcc13532ed161f9d03d72e9f4d5330913a29ec0354fa51ede",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-09/houthi-kingdom-tower-riyadh-strike-2026-12-09/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "9e2de8e8cb04f27e5872fbd403bc25b2f895c2208a63f7dad34fea71f3765f6e",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-09/houthi-kingdom-tower-riyadh-strike-2026-12-09/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "3fe041aa478cde79dbe4062cb728f22508b587a86b1905950dbce402f7734ff2",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-09/houthi-kingdom-tower-riyadh-strike-2026-12-09/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "38c8a5b7bfc3eaa518d03dcc0a4c4ec3e4390ce8681e51c9ae151aa58542a172",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-09/houthi-kingdom-tower-riyadh-strike-2026-12-09/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "48dd5f28fb607ebf2f38b2c4657b2cae545fb07226c75a8fbbc9f421ba85bd01",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-09/houthi-kingdom-tower-riyadh-strike-2026-12-09/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "c995742cabe33e3c5b515e80b8ed7722558a6abfc9ef5637d8627017c1071eca",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-09/houthi-kingdom-tower-riyadh-strike-2026-12-09/tiktok-03.jpg"
+    }
+  ]
+}
