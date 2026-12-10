@@ -1,0 +1,131 @@
+{
+  "story_id": "north-korea-ballistic-missiles-sea-of-japan-2026-12-09",
+  "revision": "v1",
+  "date": "2026-12-10",
+  "reporting_sources": [
+    "https://www.mod.go.jp/j/press/news/2026/12/09e.html",
+    "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea",
+    "https://www.cbsnews.com/news/north-korea-donald-trump-xi-summit-ballistic-missiles-florida/",
+    "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Standing owner editorial-photo approval for VNEWS daily posts (reaffirmed 6 Dec 2026).",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ]
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "Kremlin.ru / CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Kim_Jong-un_(2024)_5.jpg",
+      "original_source": "[http://en.kremlin.ru/events/president/news/74327/photos Vladimir Putin arrived in Pyongyang]",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Vladimir_Putin_and_Kim_Jong-un_%282024%29_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Office of the President of the Russian Federation",
+      "photo_date": "2024-06-18",
+      "location": "Pyongyang, North Korea",
+      "context": "File photo / Kim Jong Un, Pyongyang / Jun 2024",
+      "original_caption": "Vladimir Putin arrived in Pyongyang. With Chairman of State Affairs of the Democratic People’s Republic of Korea Kim Jong-un.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "sha1": "94eb9c7d382759dade1fdd9c7fb5fccafc97d3d4",
+      "sha256": "99966ac447e55bc29b75baf9b3b81c38e9bad448f9a6408225f857478705396f",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 2,
+      "credit": "Planet Labs Inc. / CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Satellite_image_showing_exhaust_trail_of_missile_launch_from_Hodo_peninsula_of_Democratic_People%27s_Republic_of_Korea_(DPRK)_captured_by_Planet_Labs.jpg",
+      "original_source": "https://twitter.com/will4planet/status/1125075663604539392",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Satellite_image_showing_exhaust_trail_of_missile_launch_from_Hodo_peninsula_of_Democratic_People%27s_Republic_of_Korea_%28DPRK%29_captured_by_Planet_Labs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Planet Labs Inc.",
+      "photo_date": "2019-05-04",
+      "location": "Hodo peninsula, North Korea",
+      "context": "Archive / North Korean missile launch trail / May 2019",
+      "original_caption": "Satellite image captured by Planet Labs shows a white plume of smoke from an North Korean missile test on May 4, 2019",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha1": "186badf2fca61a5c24021ab931d4cbc0d297f847",
+      "sha256": "92554f836ad25192013cc43011e344e306c3f1d1a8c77dd9388fb94783cb071c",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 3,
+      "credit": "US Coast Guard / Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Japan_Coast_Guard_ship_PLH-22.jpg",
+      "original_source": "U.S. Coast Guard photo ID 090826-G-7510C-020",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Japan_Coast_Guard_ship_PLH-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "United States Coast Guard, Petty Officer 1st Class Allyson E.T. Conroy",
+      "photo_date": "2009-08-26",
+      "location": "Seattle, Washington, USA",
+      "context": "File photo / Japan Coast Guard patrol ship / Aug 2009",
+      "original_caption": "Japan Coast Guard patrol vessel Yashima (PLH 22) in the harbor in Seattle, Washington during Operation Pacific Unity 2009.\nSEATTLE-- The U.S. Coast Guard Cutter Polar Sea is anchored as the Japan Coast Guard Cutter Yashima pulls into the U.S. Coast Guard's Pier 36 Aug. 29, 2009. The Yashima participated in Pacific Unity 2009 over the past couple of days in Port Angeles, Wash. The exercises commenced Aug. 23, and are scheduled to wrap up with closing ceremonies in Seattle Aug. 28.",
+      "license": "Public domain",
+      "license_url": "",
+      "sha1": "da0301bf5cc4c5d2ebaefa7eb52c6936d2331753",
+      "sha256": "7e9305191454a25c9d97c5a0bdf299d82d3f5c6668a64dc5b887c4aeb36bbfd1",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    }
+  ],
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "4a741ada701fcbed878d9426864acfcb904ab29c831d20eb18405dd90bb36302",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/north-korea-ballistic-missiles-sea-of-japan-2026-12-09/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "50ba0d3fd4c2a8818b2cea8922955c2f2ae2d67c27308236c8415328cb43729e",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/north-korea-ballistic-missiles-sea-of-japan-2026-12-09/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "82cc0e907256df916d4e0fd6dd4f35ede008db0cbed91d7f978c42417c578353",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/north-korea-ballistic-missiles-sea-of-japan-2026-12-09/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "7b51b5441474fa228f647012c01308adbf01239b512f201a3ff8ab7876ec6ffb",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/north-korea-ballistic-missiles-sea-of-japan-2026-12-09/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "3feb8dda10bd8b77bab45acee77f963b84a906f810ee88ef9f7025c1682690cc",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/north-korea-ballistic-missiles-sea-of-japan-2026-12-09/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "8fc8b057f17d4b7b4c93e47a39a5c9f13aca180fd2bb2369827390f71c21e926",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/north-korea-ballistic-missiles-sea-of-japan-2026-12-09/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "06c4ae2d964e83d6fdc03338385c06a5d68894f6c087e2d2be3bf412ee677185",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/north-korea-ballistic-missiles-sea-of-japan-2026-12-09/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "531aa65329a73b2acae41fa25e78b94498f50e5da8d639fb569831c7a22e876a",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/north-korea-ballistic-missiles-sea-of-japan-2026-12-09/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "e8388b87bff4170911e0feab8f61f714ae16c3feb082a0f5e3f680e981541525",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/north-korea-ballistic-missiles-sea-of-japan-2026-12-09/tiktok-03.jpg"
+    }
+  ]
+}
