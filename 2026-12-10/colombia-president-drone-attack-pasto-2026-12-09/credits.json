@@ -1,0 +1,131 @@
+{
+  "story_id": "colombia-president-drone-attack-pasto-2026-12-09",
+  "revision": "v1",
+  "date": "2026-12-10",
+  "reporting_sources": [
+    "https://www.eltiempo.com/politica/gobierno/presidente-abelardo-de-la-espriella-confirmo-que-explosion-en-pasto-se-trato-de-un-atentado-en-su-contra-alerto-que-enviaron-un-dron-en-helipuerto-3608176",
+    "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/",
+    "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+    "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Standing owner editorial-photo approval for VNEWS daily posts (reaffirmed 6 Dec 2026).",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ]
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "Abelardo de la Espriella / CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Colombian_Presidential_Candidate_Abelardo_de_la_Espriella.jpg",
+      "original_source": "https://defensoresdelapatria.com/descargas/",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Colombian_Presidential_Candidate_Abelardo_de_la_Espriella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Abelardo de la Espriella",
+      "photo_date": "2026-05-25",
+      "location": "Colombia",
+      "context": "File photo / Abelardo de la Espriella / May 2026",
+      "original_caption": "Colombian Presidential Candidate Abelardo de la Espriella giving his signature campaign salute accompanied with the slogan  \"Steadfast for the homeland\"",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sha1": "33ecbc78713e1f16eb6dc462a1851a8a0ab6dd02",
+      "sha256": "ea4838ddc8a49a61ea9afbb93adcf22a7402caf4d4b65f90beb75ad118dc6a84",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 2,
+      "credit": "Jorgelrm / CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:San_Juan_de_Pasto_de_noche.jpg",
+      "original_source": "{{own}}",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/San_Juan_de_Pasto_de_noche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Jorgelrm",
+      "photo_date": "2005-12-28",
+      "location": "Pasto, Narino, Colombia",
+      "context": "Archive / Pasto, Colombia / Dec 2005",
+      "original_caption": "Vista de San Juan de Pasto al atardecer",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sha1": "47ab9b0d01397d72ba25873e250c385a8559b1fe",
+      "sha256": "41fec49b62932b874d01faca4e612da85f3a123a36f6a9b0b0aff2270e223c60",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 3,
+      "credit": "Policia Nacional de Colombia / CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gaula_Polic%C3%ADa_de_Colombia.jpg",
+      "original_source": "https://www.flickr.com/photos/policiacolombia/48333023371/",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Gaula_Polic%C3%ADa_de_Colombia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Policía Nacional de los colombianos",
+      "photo_date": "2019-07-20",
+      "location": "Bogota, Colombia",
+      "context": "File photo / Colombian police, Bogota / Jul 2019",
+      "original_caption": "MÁS COLOMBIANOS QUE NUNCA\nLA POLICÍA NACIONAL RINDE HOMENAJE A  LA PATRIA\n3.300 policías hacen un sentido reconocimiento a todos los colombianos*. Desde La Guajira hasta el Amazonas, siempre habrá un hombre o una mujer Policía exaltando los tres pilares de la Institución: ‘una Policía para la gente, que se transforma para servir mejor y que piensa en sus policías’. Los uniformados demuestran las capacidades y fortalezas de la Policía Nacional. ‘Catalino’, un caballo nacido en Argentina, que resistió un atentado con explosivos de la guerrilla del ELN, en el que murió su jinete, el intendente Yi",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sha1": "846179466808f9fb05eb2aac714d8fb258ac10dc",
+      "sha256": "db177bc42b7866048ddfb65285b8939225575c6096b71dc2f7eb57f415a79f2b",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    }
+  ],
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "7c96d354ab73288b7ce541fabd87c22f28becc8a093daee0646cf7357985d6ae",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/colombia-president-drone-attack-pasto-2026-12-09/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "42609ae77dfa27189487b89d0b7b15a84da5c300a60c610ecf08da7c4849afa3",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/colombia-president-drone-attack-pasto-2026-12-09/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "d28004036a6238b53b5498d7ac07d491c480dd23adfae0674f4f7d60d9bbc7bc",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/colombia-president-drone-attack-pasto-2026-12-09/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "aaefdd14f87bf7eaa0c0bccefabc28cf4209dc749b1e13a89fa41ceb3fbb0704",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/colombia-president-drone-attack-pasto-2026-12-09/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "0d502eb2dcdc9cb417cfd0600321f5c2794df030c97b7bf0d0c894b924229c95",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/colombia-president-drone-attack-pasto-2026-12-09/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "8c68d931487c5fda85a24290f059e358d593c992cb64b479bcfe0ea3c4bb2f44",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/colombia-president-drone-attack-pasto-2026-12-09/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "2df33ec01b3a3ec169b93af73f7d40d38bd838da97f0de9949baf23a10cefa2e",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/colombia-president-drone-attack-pasto-2026-12-09/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "88eb06a655d4e7ec37248d2ff9d9f20fdd9237be5e78618ac9bf13efefea7025",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/colombia-president-drone-attack-pasto-2026-12-09/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "ddecad322556a7c419ad97e8724370427075d71ade836463872fc23ec6a8db01",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-10/colombia-president-drone-attack-pasto-2026-12-09/tiktok-03.jpg"
+    }
+  ]
+}
