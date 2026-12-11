@@ -1,0 +1,34 @@
+{
+  "story_id": "dark-vnews-v3-2026-12-11",
+  "date": "2026-12-11",
+  "format": "video",
+  "file": "video.mp4",
+  "source_file": "/workspace/dvp-2026-12-11/videos/dark-vnews-2026-12-11/renders/review-v3-post.mp4",
+  "source_sha256": "d8b76b3d26885e2929936662e894a8ceacc1237afd22d0032925d8f1ec41c8aa",
+  "posting_file": "dark-vnews-2026-12-11-v3-posting.mp4",
+  "sha256": "12c1ca38a611ed9dd4d4f760d583819cb95c07dfd7bbd75633e09bd3f4225100",
+  "reencode": "Source 448,779,140 bytes re-encoded without trimming: libx264 slow crf 21, 1080x1920, 60 fps, 7220 frames, yuv420p, +faststart, AAC 192k; duration 120.341 s unchanged.",
+  "thumbnail": "thumbnail.jpg",
+  "thumbnail_sha256": "8e835b7b5fa0dc502bc2dbfb0ffcb5b34e35114b45c900c069b7dadf38695026",
+  "thumbnail_credits": [
+    {
+      "person": "Vladimir Putin",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%B8%D0%BD_%282025-05-22%29_cropped.jpg",
+      "licence": "CC BY 4.0",
+      "credit": "Vladimir Putin, 22 May 2025. Photo: Press Service of the President of the Russian Federation (kremlin.ru), via Wikimedia Commons, CC BY 4.0. Cropped, background removed and composited by Post Bot."
+    },
+    {
+      "person": "Volodymyr Zelenskyy",
+      "source": "https://commons.wikimedia.org/wiki/File:Visit_of_Volodymyr_Zelenskyy%2C_President_of_Ukraine%2C_to_the_European_Commission_-_2025.jpg",
+      "licence": "CC BY 4.0",
+      "credit": "Volodymyr Zelenskyy at the European Commission, Brussels, 17 Aug 2025. Photo: Dati Bendo / European Union, 2025 / EC - Audiovisual Service, CC BY 4.0. Cropped, background removed and composited by Post Bot."
+    },
+    {
+      "element": "Globe background",
+      "credit": "Frame from the Dark VNEWS 11 Dec 2026 v3 video at 116 s, burned-in caption removed."
+    }
+  ],
+  "provenance": "Dark VNEWS 11 Dec 2026 cut review-v3, delivered by Chief Editor. Photo and footage credits for the video are embedded in the video as supplied by production.",
+  "rights_basis": "Owner-approved finished Dark VNEWS video; leader photos CC BY 4.0.",
+  "owner_approval": "Garehn's verbatim answer to the exact question (t173s726), relayed by Chief Editor at 10:10 PM AEDT, 11 Dec 2026: \"Yes, post across all 6 networks\". All 6 networks, Instagram trial reel plus main-grid reel 25 hours later."
+}
