@@ -1,0 +1,130 @@
+{
+  "story_id": "north-korea-missiles-second-day-2026-12-10",
+  "revision": "v1",
+  "date": "2026-12-11",
+  "reporting_sources": [
+    "https://www.mod.go.jp/j/press/news/2026/12/10d.html",
+    "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
+    "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Standing owner editorial-photo approval for VNEWS daily posts (reaffirmed 6 Dec 2026).",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ]
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "Stefan Krasowski / CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:North_Korea%27s_ballistic_missile_-_North_Korea_Victory_Day-2013_01.jpg",
+      "original_source": "https://www.flickr.com/photos/rapidtravelchai/9465934852/",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/North_Korea%27s_ballistic_missile_-_North_Korea_Victory_Day-2013_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Stefan Krasowski",
+      "photo_date": "2013-07-26",
+      "location": "Pyongyang, North Korea",
+      "context": "Archive / Missiles at Pyongyang parade / Jul 2013",
+      "original_caption": "North Korea's ballistic missile - North Korea Victory Day-2013",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "sha1": "d39d156c165fe57c8e01a7328d8734eb06803af9",
+      "sha256": "76477c198ca3380ee49cbb627d859f4b53daa982b012c27f6c50674638e73458",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 2,
+      "credit": "N509FZ / CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Japanese_Ministry_of_Defense_headquarters_(20230803155040).jpg",
+      "original_source": "{{own}}",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Japanese_Ministry_of_Defense_headquarters_%2820230803155040%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "N509FZ",
+      "photo_date": "2023-08-03",
+      "location": "Ichigaya, Tokyo, Japan",
+      "context": "File photo / Japan Defense Ministry, Tokyo / Aug 2023",
+      "original_caption": "Near miss.",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha1": "cc29fe881807d8c144f2a98702545804876fdb78",
+      "sha256": "b81ea4d272838cc2e2151136f42c6a0155030367dfa0751da1b55bff065cb42e",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 3,
+      "credit": "Stefan Krasowski / CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:North_Korea%27s_ballistic_missile_-_North_Korea_Victory_Day-2013_02.jpg",
+      "original_source": "https://www.flickr.com/photos/rapidtravelchai/9463152105/",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/North_Korea%27s_ballistic_missile_-_North_Korea_Victory_Day-2013_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Stefan Krasowski",
+      "photo_date": "2013-07-26",
+      "location": "Pyongyang, North Korea",
+      "context": "Archive / Missiles at Pyongyang parade / Jul 2013",
+      "original_caption": "North Korea's ballistic missile - North Korea Victory Day-2013",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "sha1": "ba8c88df5127559d9ae00d86c016de9a8c6d5d4f",
+      "sha256": "a373ee2802be7aaea45481a194e4f46234e2d43d780b40ede7949cf41be9cd95",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    }
+  ],
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "db67a460c227f6b92c7dd89f77211ee1af2b00c62662ca53e892570aa57cf788",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/north-korea-missiles-second-day-2026-12-10/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "36ea386026eb81854122f41a0f217c49e69ae430287991f298059069925c72bb",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/north-korea-missiles-second-day-2026-12-10/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "0ff95d982bc74cd148b2bab72fa8dcecbd0d4bc9a00c1ac490a53db6b4a10d15",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/north-korea-missiles-second-day-2026-12-10/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "1ca8141a8b2e13217d1134be7b468f80ca9a2b147bc24f3050bd71f6ef941b81",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/north-korea-missiles-second-day-2026-12-10/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "54435ac66a0be8b2d49c320a51897996f9394ba40ca52635edf526ef8c0bc717",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/north-korea-missiles-second-day-2026-12-10/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "a7d67960e4b4d0c30577572c5e2d867d3def3464573e98c7b307b6e1dd2c61f3",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/north-korea-missiles-second-day-2026-12-10/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "4b402801653be390d0f650fda1587594eeb363f479b1d545b74c961b67654f95",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/north-korea-missiles-second-day-2026-12-10/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "415e43a4c02c916ef54c95202417f5d9341eeef5dc486933bbd2d85918685046",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/north-korea-missiles-second-day-2026-12-10/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "b14dc006a3485501b43b1209468d4eb529b4b91a8363cc8913f4cc99e9138e52",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/north-korea-missiles-second-day-2026-12-10/tiktok-03.jpg"
+    }
+  ]
+}
