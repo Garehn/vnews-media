@@ -1,0 +1,131 @@
+{
+  "story_id": "us-state-unemployment-cyberattacks-2026-12-10",
+  "revision": "v1",
+  "date": "2026-12-11",
+  "reporting_sources": [
+    "https://www.pbs.org/newshour/nation/cyberattacks-hit-unemployment-claims-and-government-payroll-systems-in-multiple-states",
+    "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+    "https://dew.sc.gov/index.php/news/2026-12/south-carolina-department-employment-and-workforce-responds-recent-cyber-incident",
+    "https://illinoiscomptroller.gov/newsroom/press-releases/sams-restoration-underway"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Standing owner editorial-photo approval for VNEWS daily posts (reaffirmed 6 Dec 2026).",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ]
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "Michael Barera / CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Austin_August_2019_06_(Texas_Workforce_Commission).jpg",
+      "original_source": "{{own}}",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Austin_August_2019_06_%28Texas_Workforce_Commission%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Michael Barera",
+      "photo_date": "2019-08-03",
+      "location": "Austin, Texas, United States",
+      "context": "File photo / Texas Workforce Commission, Austin / Aug 2019",
+      "original_caption": "The Texas Workforce Commission building in Austin, Texas (United States).",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha1": "0f600e3fd82d8f2967b559314c90df1083c09108",
+      "sha256": "5edebc6492438ea751d084ff3580b85d5dd795680659363f3586833760cfe1a7",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 2,
+      "credit": "US Department of Labor / CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_1.jpg",
+      "original_source": "https://www.flickr.com/photos/52862363@N07/38649189512/",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "US Department of Labor",
+      "photo_date": "2017-11-14",
+      "location": "Washington, D.C., United States",
+      "context": "File photo / US Labor Department, Washington / Nov 2017",
+      "original_caption": "Washington, DC –    frances perkins Building\nOfficial Department of Labor Photograph***\nPhotographs taken by the federal government are generally part of the public domain and may be used, copied and distributed without permission. Unless otherwise noted, photos posted here may be used without the prior permission of the U.S. Department of Labor. Such materials, however, may not be used in a manner that imply any official affiliation with or endorsement of your company, website or publication.\nPhoto Credit: Department of Labor\n\nShawn T Moore",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "sha1": "db01c08a74b3746222d390ffd13d4247c7a56156",
+      "sha256": "c8bc05fcf70833fab947f8ff485db59bdde5d76ae8c457a7cbe801fb615bda10",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 3,
+      "credit": "Michael Barera / CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Madison_August_2022_107_(State_of_Wisconsin_Department_of_Workforce_Development).jpg",
+      "original_source": "{{own}}",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Madison_August_2022_107_%28State_of_Wisconsin_Department_of_Workforce_Development%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Michael Barera",
+      "photo_date": "2022-08-08",
+      "location": "Madison, Wisconsin, United States",
+      "context": "File photo / Wisconsin workforce agency, Madison / Aug 2022",
+      "original_caption": "The State of Wisconsin Department of Workforce Development building in Madison, Wisconsin (United States).",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha1": "1f7fd353bb322dc49623106eaddfe0f789c4c674",
+      "sha256": "e0be0f5e7bb8213d5e663135ed56cca7ea3925ffc7a3626383c016f2006f9fe4",
+      "changes": "Crop and resize, mild contrast adjustment, dark cover fade, context/date and creator credit labels, Anton cover and Inter explanation/follow text. Rendered outputs strip source EXIF."
+    }
+  ],
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "5240d238292c5388a3a593ccd75bf8cac6c81a7e24d1750e0a276bdcec7c15b1",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/us-state-unemployment-cyberattacks-2026-12-10/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "0ca98738bd875431a921a29d4c07cd24441a2f0344f602be4187a6e151fdfdaa",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/us-state-unemployment-cyberattacks-2026-12-10/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "8390425712fac070ed9f67af6e309b59d9536b281906002940a33f8d0e2b592f",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/us-state-unemployment-cyberattacks-2026-12-10/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "c4525ad2a2c3e7652318efc1bd081a32196584ad74ee1ac2ac08fb8d816a7c93",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/us-state-unemployment-cyberattacks-2026-12-10/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "b7dd054b8e289157782d9c6fd4f3c7e13a5503d42ccd4f29271a3fc9a2ca82f9",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/us-state-unemployment-cyberattacks-2026-12-10/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "c70232a3f48b2eeabd8b4b438199ff71c8a9ec988e11b41971217dc49e1aacf8",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/us-state-unemployment-cyberattacks-2026-12-10/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "602f5b4dbd69a18108c0d979e5c223ddfd850a51a575a6b5b408737c3c4d54e5",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/us-state-unemployment-cyberattacks-2026-12-10/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "6a4473006a21c8c5567950c8c210a2f4595dfe93351f9bf2e3b7ac86303d1434",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/us-state-unemployment-cyberattacks-2026-12-10/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "d85f6f199e9f59132d2a0283a0a55ca89204d94ebe7519b2147290cb36bb940c",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-11/us-state-unemployment-cyberattacks-2026-12-10/tiktok-03.jpg"
+    }
+  ]
+}
