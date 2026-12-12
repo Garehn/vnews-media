@@ -1,0 +1,153 @@
+{
+  "story_id": "zaporizhzhia-bus-missile-strike-2026-12-11",
+  "revision": "v1",
+  "date": "2026-12-12",
+  "reporting_sources": [
+    "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Standing owner editorial-photo approval for VNEWS daily posts (reaffirmed 6 Dec 2026).",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ]
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "State Emergency Service of Ukraine / CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Destructions_in_Zaporizhzhia_after_Russian_attack,_2026-12-02_(11).jpg",
+      "original_source": "State Emergency Service of Ukraine (official Ukrainian government release, via Wikimedia Commons)",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Destructions_in_Zaporizhzhia_after_Russian_attack%2C_2026-12-02_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "State Emergency Service of Ukraine",
+      "photo_date": "2026-12-02",
+      "location": "Zaporizhzhia, Ukraine",
+      "context": "File photo / Zaporizhzhia strike aftermath / Dec 2026",
+      "original_caption": "Apartment building in Zaporizhzhia city after Russian strike with guided air-dropped bomb on 2 December 2026. Neighboring buildings were also damaged. Five people died and 14 were injured (1, 2).",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "sha1": "c6cce823643230a990e5bc138f6fd550dec9ba33",
+      "sha256": "141dfe18ad56667aaea2350d831fdf74fd73c285fb2f8050a7588fbda29a19da",
+      "changes": "Crop and resize to 1080x1920, Anton cover headline and Inter text; slideshow video with music. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 2,
+      "credit": "State Emergency Service of Ukraine / CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Destructions_in_Zaporizhzhia_after_Russian_attack,_2026-10-10_(41).jpg",
+      "original_source": "State Emergency Service of Ukraine (official Ukrainian government release, via Wikimedia Commons)",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Destructions_in_Zaporizhzhia_after_Russian_attack%2C_2026-10-10_%2841%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "State Emergency Service of Ukraine",
+      "photo_date": "2026-10-11",
+      "location": "Zaporizhzhia, Ukraine",
+      "context": "File photo / Zaporizhzhia strike aftermath / Oct 2026",
+      "original_caption": "Apartment building in Zaporizhzhia after Russian strike on the city by 5 guided air-dropped bombs on 10 October 2026. At least 26 residential buildings were damaged (an article), 23 people were dead and 32 were injured.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "sha1": "b41b316090698196a4f0b65aff20f3dcc9d76d6a",
+      "sha256": "fab70f5262f0e72c507080b21cf2ad68f499c693c32277083b627bfd89578fad",
+      "changes": "Crop and resize to 1080x1920, Anton cover headline and Inter text; slideshow video with music. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 3,
+      "credit": "National Police of Ukraine / CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Destructions_in_Zaporizhzhia_after_Russian_attack,_2024-12-10_(11).jpg",
+      "original_source": "National Police of Ukraine (official Ukrainian government release, via Wikimedia Commons)",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Destructions_in_Zaporizhzhia_after_Russian_attack%2C_2024-12-10_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "National Police of Ukraine",
+      "photo_date": "2024-12-10",
+      "location": "Zaporizhzhia, Ukraine",
+      "context": "File photo / Zaporizhzhia strike aftermath / Dec 2024",
+      "original_caption": "Destructions in Zaporizhzhia after Russian missile strike on 10 December 2024. A medical center, business center and coffee shop were destroyed. 11 people died and 22 were injured (1, 2).",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "sha1": "73804aa1cc192727414417d71fed681ecae09a1a",
+      "sha256": "0eacf0c25a998ad7e3648dd403856d2f1a27063f58439b739d91458ae730043f",
+      "changes": "Crop and resize to 1080x1920, Anton cover headline and Inter text; slideshow video with music. Rendered outputs strip source EXIF."
+    }
+  ],
+  "slideshow": {
+    "duration_s": 11.0,
+    "bytes": 4702105,
+    "music": {
+      "title": "dystopia-master",
+      "artist": "John Bartmann",
+      "file": "/workspace/vnews-state/music/track.ogg",
+      "sha256": "0b541ec1a151824ff4596cbedefc7e327993232d23e9dfa13136b209bffe5fc2",
+      "start_s": 0.0
+    },
+    "format": "slideshow-video-v1"
+  },
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "8ea7ddcd326ad812904080f3561fbe0240dd43c3dccf6c5f0443215fe3a30c8b",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-12/zaporizhzhia-bus-missile-strike-2026-12-11/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "2f6ffec7f5cc559e16759a90b74690823bdf0521e4c05f013f3b36533e697dae",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-12/zaporizhzhia-bus-missile-strike-2026-12-11/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "e1af65591738912f46b55853b265ca3a3c2762934dbc5239e0a0293c4df8ba63",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-12/zaporizhzhia-bus-missile-strike-2026-12-11/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "a2e6f5c8fb37428a52f662eafc6e7d34f879fd10ca5f25f63df5481830769ea7",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-12/zaporizhzhia-bus-missile-strike-2026-12-11/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "22d91dc02779c6e52c711fe1bcf9d425481476dce74230eba5ccef22261eb3e9",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-12/zaporizhzhia-bus-missile-strike-2026-12-11/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "8d12883a0d5bc5b2afdca991438be6fa7694ef6f4bd732120c992665955c3066",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-12/zaporizhzhia-bus-missile-strike-2026-12-11/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "b2c4d9af2d8566200d93b7fc769e4f497bd7b110e1ebcc153f8ed95a3fc6853d",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-12/zaporizhzhia-bus-missile-strike-2026-12-11/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "41ed3ba2f583c606729500c5822503a6af3135e06c37f1beb1b806e38cbbfce5",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-12/zaporizhzhia-bus-missile-strike-2026-12-11/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "8c6e90687348a85d67da714607c03b31d3fcd4480d645ec37245e026ae5f0a2a",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-12/zaporizhzhia-bus-missile-strike-2026-12-11/tiktok-03.jpg"
+    },
+    {
+      "variant": "video",
+      "file": "slideshow.mp4",
+      "sha256": "04c0a334fdd4a8584a67c713071f4f152f50c9b3df9c4bee9b32834b0f6ff911",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-12/zaporizhzhia-bus-missile-strike-2026-12-11/slideshow.mp4"
+    },
+    {
+      "variant": "cover",
+      "file": "cover.jpg",
+      "sha256": "b2c4d9af2d8566200d93b7fc769e4f497bd7b110e1ebcc153f8ed95a3fc6853d",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-12/zaporizhzhia-bus-missile-strike-2026-12-11/cover.jpg"
+    }
+  ]
+}
