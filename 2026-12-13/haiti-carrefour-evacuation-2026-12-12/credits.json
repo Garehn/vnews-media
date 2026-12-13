@@ -1,0 +1,131 @@
+{
+  "story_id": "haiti-carrefour-evacuation-2026-12-12",
+  "revision": "v1",
+  "date": "2026-12-13",
+  "reporting_sources": [
+    "https://abcnews.com/International/wireStory/thousands-evacuated-city-haitis-capital-international-forces-battle-138878752",
+    "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs",
+    "https://www.investing.com/news/world-news/haitians-fleeing-gang-violence-ferried-to-safety-as-fighting-displaces-thousands-5083738"
+  ],
+  "owner_approval": {
+    "date": "2026-12-04",
+    "basis": "Standing owner editorial-photo approval for VNEWS daily posts (reaffirmed 6 Dec 2026).",
+    "scope": [
+      "instagram",
+      "facebook",
+      "threads",
+      "tiktok",
+      "x"
+    ]
+  },
+  "photos": [
+    {
+      "order": 1,
+      "credit": "U.S. Air Force photo by Senior Airman Mitchell Corley / Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Department_Of_Defense_to_Deliver_Additional_MRAPS,_Turrets_for_The_MSS_Mission_In_Haiti_(8607908).jpg",
+      "original_source": "U.S. Air Force (public domain, US federal government work)",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Department_Of_Defense_to_Deliver_Additional_MRAPS%2C_Turrets_for_The_MSS_Mission_In_Haiti_%288607908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "U.S. Air Force photo by Senior Airman Mitchell Corley",
+      "photo_date": "2024-07-07",
+      "location": "Port-au-Prince, Haiti",
+      "context": "File photo / MRAP armored vehicles, Port-au-Prince / 7 Jul 2024",
+      "original_caption": "PORT-AU-PRINCE, Haiti — U.S. Department of Defense supplied Mine-Resistant Ambush Protected (MRAP) vehicles delivered to Port-au-Prince, Haiti, July 6-8, 2024 are prepared for transfer to Kenyan personnel deployed to the Caribbean nation as part of the Multinational Security Support (MSS) mission. The MSS Mission is utilizing 10 MRAPs transferred to it to help the Haitian National Police restore security in regions impacted by widespread gang violence. The MRAPs were delivered as part of the U.S. government’s ongoing support to Haitian-led security efforts in the country. At the direction of U",
+      "license": "Public domain (US federal government work)",
+      "license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
+      "sha1": "c0652672bd2aac54d2bb5fa71c99ce9d5a0bdd83",
+      "sha256": "307ea565d53a336d6d8872bf8d89e55856798734e9c6528608329f6dbc14a64c",
+      "changes": "Crop and resize, Anton cover headline and Inter text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 2,
+      "credit": "PWRDF / CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Carrefour,_Haiti.jpg",
+      "original_source": "PWRDF via Flickr (_IGP2987), Flickr-reviewed on Commons",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Carrefour%2C_Haiti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "PWRDF (Presbyterian World Service & Development), Canada",
+      "photo_date": "2011-11-27",
+      "location": "Carrefour, Haiti",
+      "context": "Archive / Carrefour hillside / 27 Nov 2011",
+      "original_caption": "The view across the river of the houses on top of houses up the hills of Carrefour, Haiti.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "sha1": "b57d4acc27e08345b24b211c2c2bb16390b1b51d",
+      "sha256": "b7848d4a7c6fdbc92cddaf37bd4ca7e0445fa8b1ba4c87e995f8687f5cc6c79e",
+      "changes": "Crop and resize, Anton cover headline and Inter text. Rendered outputs strip source EXIF."
+    },
+    {
+      "order": 3,
+      "credit": "U.S. Embassy Haiti / Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Guatemalian_and_Salvadorian_arrival-82_(54243433507).jpg",
+      "original_source": "U.S. Embassy Haiti via Flickr (usembassyhaiti), US government work; FlickreviewR passed",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Guatemalian_and_Salvadorian_arrival-82_%2854243433507%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "U.S. Embassy Haiti",
+      "photo_date": "2025-01-03",
+      "location": "Haiti",
+      "context": "Archive / Security mission troops arrive in Haiti / 3 Jan 2025",
+      "original_caption": "MSSM Troops arrival in Haiti - January 3, 2025",
+      "license": "Public domain (PD-USGov-DOS)",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-DOS",
+      "sha1": "aff85af65ea9de0a526d1851f26e2984f6b95536",
+      "sha256": "8ddf4ecde92b9ba8b5c562a87b3f36bbfef59e2e8471daf8a0917672c5952ef6",
+      "changes": "Crop and resize, Anton cover headline and Inter text. Rendered outputs strip source EXIF."
+    }
+  ],
+  "slideshow": null,
+  "files": [
+    {
+      "variant": "feed",
+      "file": "01.jpg",
+      "sha256": "d441a77847d0150de73660033d42edb5be6d1ee0ac3b2de795378a9d7d8001b8",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-13/haiti-carrefour-evacuation-2026-12-12/01.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "02.jpg",
+      "sha256": "253094b32d351ac4f5f8514101046bcfa3e0b6025dc2692e52ec973282ab3513",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-13/haiti-carrefour-evacuation-2026-12-12/02.jpg"
+    },
+    {
+      "variant": "feed",
+      "file": "03.jpg",
+      "sha256": "9b068a8be72d90aaaadf72297c9765fd21d3c7c99b66cd5c5ed589f55c129ec9",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-13/haiti-carrefour-evacuation-2026-12-12/03.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-01.jpg",
+      "sha256": "37868f970aa464868d4f5c1438e482251565ce94e3eaa6a428d015b918a67fb1",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-13/haiti-carrefour-evacuation-2026-12-12/instagram-01.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-02.jpg",
+      "sha256": "afc634fc128f173dc0ce9c4909c37dfb2478276f7739fd35de65a2a8a07d6dad",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-13/haiti-carrefour-evacuation-2026-12-12/instagram-02.jpg"
+    },
+    {
+      "variant": "instagram",
+      "file": "instagram-03.jpg",
+      "sha256": "0b769dbaee0b08e392c6aeb740b9530231df8c5177257d513bd14ebdef49cd0f",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-13/haiti-carrefour-evacuation-2026-12-12/instagram-03.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-01.jpg",
+      "sha256": "35f782f2d06367c1204b70bdbcec7003023973bc92d455735dfc0ad54f2a5aa9",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-13/haiti-carrefour-evacuation-2026-12-12/tiktok-01.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-02.jpg",
+      "sha256": "6b3ef6685d4f16711549d788b8f18611b1e69d90ef66f079b2021f169ee4026f",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-13/haiti-carrefour-evacuation-2026-12-12/tiktok-02.jpg"
+    },
+    {
+      "variant": "tiktok",
+      "file": "tiktok-03.jpg",
+      "sha256": "15702e5dde64b705e6ef63e1044a5578b1ff3b1e005e4cf7b16247c08a00ad38",
+      "url": "https://raw.githubusercontent.com/Garehn/vnews-media/main/2026-12-13/haiti-carrefour-evacuation-2026-12-12/tiktok-03.jpg"
+    }
+  ]
+}
