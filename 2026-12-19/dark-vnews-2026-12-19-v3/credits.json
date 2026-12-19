@@ -1,0 +1,35 @@
+{
+  "thumbnail": "thumbnail.jpg (1080x1920, dark editorial cover in the 14/18 Dec style; title inside IG 4:5 safe crop)",
+  "thumbnail_sha256": "a472c8e67fd5ed5618d2baaeb8d552df7984f91158cdaca7f51c8c4d3c8ff5ca",
+  "files": {
+    "dark-vnews-2026-12-19-review-v3-post.mp4": "268b889d62cda3a93fa6598d454bbfbdbf1ed9339e7ec55eca8e4faa821deb5b",
+    "dark-vnews-2026-12-19-yt-tt-threads-x-v3-post.mp4": "b3b5b158a87cc768a0b8dc37c83c8f73e5531cd3cb7493e7345cafc31f3154c5",
+    "thumbnail.jpg": "a472c8e67fd5ed5618d2baaeb8d552df7984f91158cdaca7f51c8c4d3c8ff5ca"
+  },
+  "assets": [
+    {
+      "subject": "Vladimir Putin",
+      "source": "https://commons.wikimedia.org/wiki/File%3APutin_V_2026_08_10_%28cropped%29.png",
+      "licence": "CC BY 4.0",
+      "author": "Пресс-служба Президента России",
+      "modifications": "background removed, colour graded, rim lit, composited"
+    },
+    {
+      "subject": "Volodymyr Zelenskyy",
+      "source": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_in_2022.jpg",
+      "licence": "Public domain",
+      "author": "President of Ukraine from Україна",
+      "modifications": "background removed, colour graded, rim lit, composited"
+    },
+    {
+      "subject": "Globe background",
+      "source": "Frame from the in-house 14 Dec 2026 world news globe render",
+      "licence": "Own production"
+    },
+    {
+      "subject": "Typeface",
+      "source": "Anton (Google Fonts)",
+      "licence": "SIL Open Font License 1.1"
+    }
+  ]
+}
