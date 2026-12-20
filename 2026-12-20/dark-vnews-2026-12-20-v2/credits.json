@@ -1,0 +1,35 @@
+{
+  "thumbnail": "thumbnail.jpg (1080x1920, dark editorial cover in the 14/18/19 Dec style; title inside IG 4:5 safe crop)",
+  "thumbnail_sha256": "ad5aaf3304d13b1f12c4e13aeb58727d179cb655dfef50aa2695f5166d677397",
+  "files": {
+    "dark-vnews-2026-12-20-review-v2-post.mp4": "bad6487883011a0fa203f1c17410b704097267dd670518ba1801f385906aa1c2",
+    "dark-vnews-2026-12-20-yt-tt-threads-x-v2-post.mp4": "939e7cb867b3870d686e7d85258a615b17d1c6ba1bfc37b5be2d8e74d98c400b",
+    "thumbnail.jpg": "ad5aaf3304d13b1f12c4e13aeb58727d179cb655dfef50aa2695f5166d677397"
+  },
+  "assets": [
+    {
+      "subject": "Vladimir Putin",
+      "source": "https://commons.wikimedia.org/wiki/File%3APutin_V_2026_08_10_%28cropped%29.png",
+      "licence": "CC BY 4.0",
+      "author": "Пресс-служба Президента России",
+      "modifications": "background removed, colour graded, rim lit, composited"
+    },
+    {
+      "subject": "Donald Trump",
+      "source": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg",
+      "licence": "Public domain",
+      "author": "Daniel Torok / The White House",
+      "modifications": "background removed, colour graded, rim lit, composited"
+    },
+    {
+      "subject": "Globe background",
+      "source": "Frame from the in-house 14 Dec 2026 world news globe render",
+      "licence": "Own production"
+    },
+    {
+      "subject": "Typeface",
+      "source": "Anton (Google Fonts)",
+      "licence": "SIL Open Font License 1.1"
+    }
+  ]
+}
